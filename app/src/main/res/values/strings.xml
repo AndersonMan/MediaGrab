@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MediaGrab</string>
+    <string name="channel_download_name">Telechargements</string>
+    <string name="channel_download_desc">Progression des telechargements en cours</string>
+</resources>

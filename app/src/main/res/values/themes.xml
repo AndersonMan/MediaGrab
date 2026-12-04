@@ -1,0 +1,4 @@
+<resources>
+    <!-- Theme de base : Compose gere les couleurs, on part d'un theme sans ActionBar. -->
+    <style name="Theme.MediaGrab" parent="android:Theme.Material.NoActionBar" />
+</resources>
